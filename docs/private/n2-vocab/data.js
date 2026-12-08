@@ -50357,15 +50357,19 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "の",
-                  "t": 0.54
+                  "t": 0.48
                 },
                 {
                   "text": "バ",
-                  "t": 0.78
+                  "t": 0.7
                 },
                 {
-                  "text": "ッグ",
-                  "t": 1
+                  "text": "ッ",
+                  "t": 0.96
+                },
+                {
+                  "text": "グ",
+                  "t": 1.02
                 }
               ],
               "zh": "空包",
@@ -50373,7 +50377,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "空"
               ],
-              "audio": "audio/seg-edf1e15599cd.mp3"
+              "audio": "audio/seg-256f26799816.mp3"
             },
             {
               "id": 890,
