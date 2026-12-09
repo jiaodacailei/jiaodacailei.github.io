@@ -96557,24 +96557,24 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "ら",
-                  "t": 0.82
+                  "t": 0.84
                 },
                 {
                   "text": "し",
-                  "t": 0.9
+                  "t": 0.94
                 },
                 {
                   "text": "は",
-                  "t": 1.02
+                  "t": 1.04
                 },
                 {
                   "text": "寂",
                   "kana": "さみ",
-                  "t": 1.14
+                  "t": 1.16
                 },
                 {
                   "text": "しい",
-                  "t": 1.5
+                  "t": 1.54
                 },
                 {
                   "text": "。"
@@ -96585,7 +96585,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "寂しい"
               ],
-              "audio": "audio/seg-f40ceb911226.mp3"
+              "audio": "audio/seg-e82078d65aaa.mp3"
             },
             {
               "id": 1771,
@@ -96604,7 +96604,7 @@ window.LESSON_DATA = {
                 {
                   "text": "夜道",
                   "kana": "よみち",
-                  "t": 0.9
+                  "t": 0.82
                 }
               ],
               "zh": "冷清的夜路",
@@ -96612,7 +96612,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "寂しい"
               ],
-              "audio": "audio/seg-263f03bdf7a7.mp3"
+              "audio": "audio/seg-163d71e9bb2a.mp3"
             },
             {
               "id": 1772,
@@ -96625,7 +96625,7 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "と",
-                  "t": 0.25
+                  "t": 0.26
                 },
                 {
                   "text": "こ",
@@ -96633,24 +96633,24 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "ろ",
-                  "t": 0.76
+                  "t": 0.77
                 },
                 {
                   "text": "が",
-                  "t": 1.01
+                  "t": 1.02
                 },
                 {
                   "text": "寂",
                   "kana": "さみ",
-                  "t": 1.27
+                  "t": 1.28
                 },
                 {
                   "text": "し",
-                  "t": 1.52
+                  "t": 1.54
                 },
                 {
                   "text": "い",
-                  "t": 1.77
+                  "t": 1.79
                 },
                 {
                   "text": "。"
@@ -96661,7 +96661,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "寂しい"
               ],
-              "audio": "audio/seg-09ed6845ad7b.mp3"
+              "audio": "audio/seg-3c4f10de68d7.mp3"
             }
           ],
           "groups": null,
