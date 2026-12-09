@@ -62976,16 +62976,16 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "ち",
-                  "t": 1.26
+                  "t": 1.24
                 },
                 {
                   "text": "堪",
                   "kana": "こた",
-                  "t": 1.4
+                  "t": 1.38
                 },
                 {
                   "text": "える",
-                  "t": 1.58
+                  "t": 1.6
                 },
                 {
                   "text": "。"
@@ -62996,7 +62996,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "ぎりぎり"
               ],
-              "audio": "audio/seg-9b374ac72d19.mp3"
+              "audio": "audio/seg-4f3a09873f29.mp3"
             }
           ],
           "groups": null,
