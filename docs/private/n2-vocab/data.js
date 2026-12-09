@@ -65355,7 +65355,7 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "引",
-                  "kana": "ひ",
+                  "kana": "び",
                   "t": 0.58
                 },
                 {
