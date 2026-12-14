@@ -54837,12 +54837,12 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "が",
-                  "t": 0.8
+                  "t": 0.78
                 },
                 {
                   "text": "消",
                   "kana": "き",
-                  "t": 1.02
+                  "t": 1
                 },
                 {
                   "text": "え",
@@ -54850,12 +54850,12 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "行",
-                  "kana": "い",
-                  "t": 1.32
+                  "kana": "ゆ",
+                  "t": 1.34
                 },
                 {
                   "text": "く",
-                  "t": 1.46
+                  "t": 1.48
                 },
                 {
                   "text": "。"
@@ -54866,7 +54866,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "消え行く"
               ],
-              "audio": "audio/seg-5686a8827a10.mp3"
+              "audio": "audio/seg-de7401e99d6e.mp3"
             }
           ],
           "groups": null,
