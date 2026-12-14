@@ -19007,7 +19007,7 @@ window.LESSON_DATA = {
                   "text": "。"
                 }
               ],
-              "zh": "给花盆浇水。",
+              "zh": "给盆栽浇水。",
               "notes": "",
               "blanks": [
                 "植木"
