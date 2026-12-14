@@ -289,6 +289,7 @@ _KANJI_MIN_MORA = {
 
 
 _TOKEN_READING_OVERRIDES_UNCONDITIONAL = {
+    "一日千秋": "いちじつせんしゅう",   # 0342 一日千秋の思い：四字熟语，pykakasi 读成いちにちちあき
     # 東方明珠（上海东方明珠塔）：pykakasi 读成ひがしかた/あけみ，应为とうほう/めいじゅ
     "東方": "とうほう", "明珠": "めいじゅ",
     # "風車"统一读ふうしゃ（pykakasi 默认かざぐるま，与TTS音频不一致）

@@ -34489,21 +34489,21 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "一日千秋",
-                  "kana": "いちにちちあき",
+                  "kana": "いちじつせんしゅう",
                   "t": 0
                 },
                 {
                   "text": "の",
-                  "t": 1.3
+                  "t": 1.34
                 },
                 {
                   "text": "思",
                   "kana": "おも",
-                  "t": 1.58
+                  "t": 1.6
                 },
                 {
                   "text": "い",
-                  "t": 1.74
+                  "t": 1.76
                 }
               ],
               "zh": "一日三秋之感",
@@ -34511,7 +34511,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "思い"
               ],
-              "audio": "audio/seg-dedd758f7fe1.mp3"
+              "audio": "audio/seg-860af098c9a8.mp3"
             },
             {
               "id": 592,
