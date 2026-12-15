@@ -62387,7 +62387,7 @@ window.LESSON_DATA = {
                   "text": "。"
                 }
               ],
-              "zh": "划出一道弧线。",
+              "zh": "划出一道曲线。",
               "notes": "",
               "blanks": [
                 "曲線を描く"
