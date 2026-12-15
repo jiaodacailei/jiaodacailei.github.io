@@ -46956,7 +46956,7 @@ window.LESSON_DATA = {
                   "text": "。"
                 }
               ],
-              "zh": "取得胜利。",
+              "zh": "收获胜利。",
               "notes": "",
               "blanks": [
                 "勝ち"
