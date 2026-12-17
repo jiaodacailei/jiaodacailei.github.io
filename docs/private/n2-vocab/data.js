@@ -105514,7 +105514,7 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "下座",
-                  "kana": "げざ",
+                  "kana": "しもざ",
                   "t": 0
                 }
               ],
@@ -105523,7 +105523,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "下座"
               ],
-              "audio": "audio/seg-d8faff660d72.mp3"
+              "audio": "audio/seg-b403829c8bf8.mp3"
             },
             {
               "id": 1936,
