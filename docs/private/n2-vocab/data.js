@@ -103878,12 +103878,12 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "い",
-                  "t": 0.62
+                  "t": 0.6
                 },
                 {
                   "text": "柄",
                   "kana": "がら",
-                  "t": 0.82
+                  "t": 0.76
                 },
                 {
                   "text": "の",
@@ -103892,7 +103892,7 @@ window.LESSON_DATA = {
                 {
                   "text": "着物",
                   "kana": "きもの",
-                  "t": 1.02
+                  "t": 1.1
                 }
               ],
               "zh": "花纹素雅的和服",
@@ -103900,7 +103900,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "渋い"
               ],
-              "audio": "audio/seg-2ba71be412f6.mp3"
+              "audio": "audio/seg-fbfa9d186c9d.mp3"
             },
             {
               "id": 1906,
