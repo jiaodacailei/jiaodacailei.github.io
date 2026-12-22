@@ -8229,21 +8229,21 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "石",
-                  "kana": "いし",
+                  "kana": "せっ",
                   "t": 0
                 },
                 {
                   "text": "け",
-                  "t": 0.52
+                  "t": 0.6
                 },
                 {
                   "text": "んの",
-                  "t": 0.78
+                  "t": 0.82
                 },
                 {
                   "text": "泡",
                   "kana": "あわ",
-                  "t": 0.98
+                  "t": 1.0
                 }
               ],
               "zh": "肥皂泡",
@@ -8251,7 +8251,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "泡"
               ],
-              "audio": "audio/seg-b373d771a928.mp3"
+              "audio": "audio/seg-4eed2974128e.mp3"
             },
             {
               "id": 156,
