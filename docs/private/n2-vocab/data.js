@@ -136294,7 +136294,7 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "一隻",
-                  "kana": "いちせき",
+                  "kana": "いっせき",
                   "t": 0.84
                 }
               ],
@@ -255020,7 +255020,7 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "一点",
-                  "kana": "いちてん",
+                  "kana": "いってん",
                   "t": 0
                 },
                 {
@@ -277604,7 +277604,7 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "一粒",
-                  "kana": "いちつぶ",
+                  "kana": "ひとつぶ",
                   "t": 0
                 },
                 {
@@ -320250,7 +320250,7 @@ window.LESSON_DATA = {
         },
         {
           "text": "一週間",
-          "kana": "いちしゅうかん"
+          "kana": "いっしゅうかん"
         },
         {
           "text": "しか"
