@@ -111034,25 +111034,25 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "の",
-                  "t": 0.9
+                  "t": 0.88
                 },
                 {
                   "text": "主食",
                   "kana": "しゅしょく",
-                  "t": 1.12
+                  "t": 1.1
                 },
                 {
                   "text": "は",
-                  "t": 1.4
+                  "t": 1.38
                 },
                 {
                   "text": "米",
                   "kana": "こめ",
-                  "t": 1.64
+                  "t": 1.66
                 },
                 {
                   "text": "だ",
-                  "t": 1.64
+                  "t": 1.86
                 },
                 {
                   "text": "。"
@@ -111063,7 +111063,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "主食"
               ],
-              "audio": "audio/seg-fd6afcad8fe8.mp3"
+              "audio": "audio/seg-319bf4ea735e.mp3"
             }
           ],
           "groups": null,
