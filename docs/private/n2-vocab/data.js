@@ -4613,7 +4613,7 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "一等賞",
-                  "kana": "いちとうしょう",
+                  "kana": "いっとうしょう",
                   "t": 0
                 },
                 {
@@ -183862,7 +183862,7 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "一等賞",
-                  "kana": "いちとうしょう",
+                  "kana": "いっとうしょう",
                   "t": 0
                 },
                 {
