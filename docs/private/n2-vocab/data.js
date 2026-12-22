@@ -7667,7 +7667,7 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "金",
-                  "kana": "かね",
+                  "kana": "がね",
                   "t": 0.52
                 },
                 {
