@@ -76935,7 +76935,7 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "太",
-                  "kana": "ふと",
+                  "kana": "ぶと",
                   "t": 0.62
                 },
                 {
