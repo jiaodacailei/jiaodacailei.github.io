@@ -598,6 +598,11 @@ def _resolve_hira(orig, hira, prev_orig, next_char=None, prev2_orig=None):
     # "小太り"=こぶとり（pykakasi 读 しょうふとり）
     if orig == "小" and next_char == "太":
         return "こ"
+    # "石けん"=せっけん（pykakasi 读 いし）；"四字熟語"=よじじゅくご（pykakasi 读 よん）
+    if orig == "石" and next_char == "け":
+        return "せっ"
+    if orig == "四" and next_char == "字":
+        return "よ"
     if orig == "太り" and prev_orig == "小":
         return "ぶとり"          # 小太り：连浊
     # "末っ子"=すえっこ（pykakasi 把"末"读成まつ）
