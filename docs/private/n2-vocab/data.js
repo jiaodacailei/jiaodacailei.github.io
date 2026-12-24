@@ -8243,7 +8243,7 @@ window.LESSON_DATA = {
                 {
                   "text": "泡",
                   "kana": "あわ",
-                  "t": 1.0
+                  "t": 1
                 }
               ],
               "zh": "肥皂泡",
@@ -55057,12 +55057,12 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "に",
-                  "t": 0.62
+                  "t": 0.64
                 },
                 {
                   "text": "引",
                   "kana": "ひ",
-                  "t": 0.84
+                  "t": 0.86
                 },
                 {
                   "text": "き",
@@ -55071,7 +55071,7 @@ window.LESSON_DATA = {
                 {
                   "text": "受",
                   "kana": "う",
-                  "t": 1.14
+                  "t": 1.12
                 },
                 {
                   "text": "ける",
@@ -55086,7 +55086,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "気軽に"
               ],
-              "audio": "audio/seg-979bef381613.mp3"
+              "audio": "audio/seg-87095ccc88ef.mp3"
             },
             {
               "id": 979,
