@@ -11325,7 +11325,7 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "幾日",
-                  "kana": "いくか",
+                  "kana": "いくにち",
                   "t": 0
                 }
               ],
