@@ -1,5 +1,6 @@
 *.xlsx
 *.pdf
+!docs/downloads/*.pdf
 .idea/
 .claude/settings.local.json
 .claude/scheduled_tasks.lock
