@@ -127082,7 +127082,7 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "に",
-                  "t": 0.66
+                  "t": 0.68
                 },
                 {
                   "text": "図々",
@@ -127091,15 +127091,15 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "しい",
-                  "t": 1.6
+                  "t": 1.5
                 },
                 {
                   "text": "や",
-                  "t": 1.78
+                  "t": 1.6
                 },
                 {
                   "text": "つだ",
-                  "t": 2.02
+                  "t": 1.84
                 },
                 {
                   "text": "。"
@@ -127110,7 +127110,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "図々しい"
               ],
-              "audio": "audio/seg-3a67347321a5.mp3"
+              "audio": "audio/seg-3f4b1715cd99.mp3"
             }
           ],
           "groups": null,
