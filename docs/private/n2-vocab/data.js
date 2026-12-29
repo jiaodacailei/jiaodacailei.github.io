@@ -128635,7 +128635,7 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "二",
-                  "kana": "に",
+                  "kana": "ふた",
                   "t": 0
                 },
                 {

@@ -621,6 +621,8 @@ def _resolve_hira(orig, hira, prev_orig, next_char=None, prev2_orig=None):
         return "さんせ"          # 三世代（さんせだい）
     if orig == "一" and next_char == "艘":
         return "いっ"            # 一艘（いっそう）
+    if orig == "二" and next_char == "筋":
+        return "ふた"            # 二筋道（ふたすじみち）
     if orig == "一" and next_char == "揃":
         return "ひと"            # 一揃い（ひとそろい）
     # "その節""節を守る"：词条"節（せつ）"，孤立的节读ふし
