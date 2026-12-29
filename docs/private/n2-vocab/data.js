@@ -4929,7 +4929,7 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "後片付",
-                  "kana": "あとかたづけ",
+                  "kana": "あとかたづ",
                   "t": 0.94
                 },
                 {
@@ -10871,7 +10871,7 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "大阪行",
-                  "kana": "おおさかいき",
+                  "kana": "おおさかい",
                   "t": 0
                 },
                 {
@@ -20468,7 +20468,7 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "案内係",
-                  "kana": "あんないがかり",
+                  "kana": "あんないがか",
                   "t": 0
                 },
                 {
@@ -50884,7 +50884,7 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "体付",
-                  "kana": "からだつき",
+                  "kana": "からだつ",
                   "t": 1.38
                 },
                 {
@@ -131028,7 +131028,7 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "海岸沿",
-                  "kana": "かいがんぞい",
+                  "kana": "かいがんぞ",
                   "t": 1.24
                 },
                 {
@@ -131705,16 +131705,16 @@ window.LESSON_DATA = {
                 {
                   "text": "鈴",
                   "kana": "すず",
-                  "t": 0.74
+                  "t": 0.72
                 },
                 {
                   "text": "の",
-                  "t": 1.04
+                  "t": 0.96
                 },
                 {
                   "text": "音",
                   "kana": "おと",
-                  "t": 1.2
+                  "t": 1.22
                 }
               ],
               "zh": "清脆的铃音。",
@@ -131722,7 +131722,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "澄んだ"
               ],
-              "audio": "audio/seg-89b989ad5b65.mp3"
+              "audio": "audio/seg-2a2098c95d8a.mp3"
             },
             {
               "id": 2455,
@@ -198711,7 +198711,7 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "月並",
-                  "kana": "つきなみ",
+                  "kana": "つきな",
                   "t": 0
                 },
                 {
@@ -214831,7 +214831,7 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "鉢植",
-                  "kana": "はちうえ",
+                  "kana": "はちう",
                   "t": 0
                 },
                 {
@@ -280021,7 +280021,7 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "大阪行",
-                  "kana": "おおさかいき",
+                  "kana": "おおさかい",
                   "t": 0
                 },
                 {
@@ -300917,7 +300917,7 @@ window.LESSON_DATA = {
       "stemTokens": [
         {
           "text": "海岸沿",
-          "kana": "かいがんぞい"
+          "kana": "かいがんぞ"
         },
         {
           "text": "いの"
@@ -305156,7 +305156,7 @@ window.LESSON_DATA = {
           "tokens": [
             {
               "text": "体付",
-              "kana": "からだつき"
+              "kana": "からだつ"
             },
             {
               "text": "き"

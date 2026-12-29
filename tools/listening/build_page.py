@@ -621,6 +621,13 @@ def _resolve_hira(orig, hira, prev_orig, next_char=None, prev2_orig=None):
         return "さんせ"          # 三世代（さんせだい）
     if orig == "一" and next_char == "艘":
         return "いっ"            # 一艘（いっそう）
+    # "海岸沿い"：pykakasi把"海岸沿"读成かいがんぞい（连送り仮名い一起读了），
+    # 而"い"又单独成token，注音变成かいがんぞい+い，多一个い
+    if orig.endswith("沿") and hira.endswith("ぞい") and next_char == "い":
+        return hira[:-1]
+    # 同类：pykakasi把送り仮名一起读进了汉字token，送り仮名又单独成token，注音重复
+    if orig in ("後片付", "大阪行", "案内係", "体付", "月並", "鉢植") and next_char and hira.endswith(next_char):
+        return hira[:-1]    # 後片付け/大阪行き/案内係り/体付き/月並み/鉢植え
     if orig == "二" and next_char == "筋":
         return "ふた"            # 二筋道（ふたすじみち）
     if orig == "一" and next_char == "揃":
