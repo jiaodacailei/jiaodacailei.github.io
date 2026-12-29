@@ -128609,16 +128609,16 @@ window.LESSON_DATA = {
                 {
                   "text": "一筋",
                   "kana": "ひとすじ",
-                  "t": 0.3
+                  "t": 0
                 },
                 {
                   "text": "の",
-                  "t": 0.8
+                  "t": 0.95
                 },
                 {
                   "text": "光明",
                   "kana": "こうみょう",
-                  "t": 1.04
+                  "t": 1.43
                 }
               ],
               "zh": "一线光明",
@@ -128626,7 +128626,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "一筋"
               ],
-              "audio": "audio/seg-37cf605f683e.mp3"
+              "audio": "audio/seg-bc1c9eccbafb.mp3"
             },
             {
               "id": 2401,
