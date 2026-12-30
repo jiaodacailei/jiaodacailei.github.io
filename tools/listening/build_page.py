@@ -631,6 +631,8 @@ def _resolve_hira(orig, hira, prev_orig, next_char=None, prev2_orig=None):
     # "一日歩き続けて"：一日=一整天读いちにち，pykakasi默认读ついたち（1号）
     if orig == "一日" and next_char == "歩":
         return "いちにち"
+    if orig == "一日" and next_char == "に" and prev_orig == "からは":
+        return "いちにち"      # ATMからは一日に二万元（一天）
     if orig == "二" and next_char == "筋":
         return "ふた"            # 二筋道（ふたすじみち）
     if orig == "一" and next_char == "揃":

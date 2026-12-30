@@ -334150,7 +334150,7 @@ window.LESSON_DATA = {
         },
         {
           "text": "一日",
-          "kana": "ついたち"
+          "kana": "いちにち"
         },
         {
           "text": "に"
