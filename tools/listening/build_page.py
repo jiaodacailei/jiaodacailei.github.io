@@ -628,6 +628,9 @@ def _resolve_hira(orig, hira, prev_orig, next_char=None, prev2_orig=None):
     # 同类：pykakasi把送り仮名一起读进了汉字token，送り仮名又单独成token，注音重复
     if orig in ("後片付", "大阪行", "案内係", "体付", "月並", "鉢植") and next_char and hira.endswith(next_char):
         return hira[:-1]    # 後片付け/大阪行き/案内係り/体付き/月並み/鉢植え
+    # "一日歩き続けて"：一日=一整天读いちにち，pykakasi默认读ついたち（1号）
+    if orig == "一日" and next_char == "歩":
+        return "いちにち"
     if orig == "二" and next_char == "筋":
         return "ふた"            # 二筋道（ふたすじみち）
     if orig == "一" and next_char == "揃":

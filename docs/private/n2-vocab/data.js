@@ -66058,30 +66058,30 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "一日",
-                  "kana": "ついたち",
+                  "kana": "いちにち",
                   "t": 0
                 },
                 {
                   "text": "歩",
                   "kana": "ある",
-                  "t": 0.78
+                  "t": 0.76
                 },
                 {
                   "text": "き",
-                  "t": 1.06
+                  "t": 1.02
                 },
                 {
                   "text": "続",
                   "kana": "つづ",
-                  "t": 1.24
+                  "t": 1.2
                 },
                 {
                   "text": "けて",
-                  "t": 1.46
+                  "t": 1.44
                 },
                 {
                   "text": "も",
-                  "t": 1.7
+                  "t": 1.66
                 },
                 {
                   "text": "う",
@@ -66089,23 +66089,23 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "く",
-                  "t": 2.02
+                  "t": 2
                 },
                 {
                   "text": "た",
-                  "t": 2.12
+                  "t": 2.08
                 },
                 {
                   "text": "く",
-                  "t": 2.2
+                  "t": 2.18
                 },
                 {
                   "text": "た",
-                  "t": 2.34
+                  "t": 2.3
                 },
                 {
                   "text": "だ",
-                  "t": 2.44
+                  "t": 2.4
                 },
                 {
                   "text": "。"
@@ -66116,7 +66116,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "くたくただ"
               ],
-              "audio": "audio/seg-53c2fc154cd4.mp3"
+              "audio": "audio/seg-781b2e736fc3.mp3"
             }
           ],
           "groups": null,
