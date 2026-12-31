@@ -133075,21 +133075,21 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "を",
-                  "t": 0.6
+                  "t": 0.5
                 },
                 {
                   "text": "意識",
                   "kana": "いしき",
-                  "t": 0.82
+                  "t": 0.72
                 },
                 {
                   "text": "する",
-                  "t": 1.12
+                  "t": 1.1
                 },
                 {
                   "text": "年齢",
                   "kana": "ねんれい",
-                  "t": 1.4
+                  "t": 1.36
                 }
               ],
               "zh": "意识到性的年纪",
@@ -133097,7 +133097,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "性"
               ],
-              "audio": "audio/seg-8fd9db3d586e.mp3"
+              "audio": "audio/seg-576033c3555b.mp3"
             },
             {
               "id": 2480,
@@ -133111,16 +133111,16 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "の",
-                  "t": 0.56
+                  "t": 0.58
                 },
                 {
                   "text": "目覚",
                   "kana": "めざ",
-                  "t": 0.76
+                  "t": 0.8
                 },
                 {
                   "text": "め",
-                  "t": 1.04
+                  "t": 1.08
                 }
               ],
               "zh": "情窦初开",
@@ -133128,7 +133128,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "性"
               ],
-              "audio": "audio/seg-f54fce713b7f.mp3"
+              "audio": "audio/seg-72907b82306a.mp3"
             }
           ],
           "groups": null,
