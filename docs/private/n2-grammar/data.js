@@ -9076,7 +9076,7 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "何",
-                  "kana": "なん",
+                  "kana": "なに",
                   "t": 7.02
                 },
                 {
@@ -10451,7 +10451,7 @@ window.LESSON_DATA = {
                     },
                     {
                       "text": "何",
-                      "kana": "なん",
+                      "kana": "なに",
                       "t": 7.02
                     },
                     {

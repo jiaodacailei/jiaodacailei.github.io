@@ -1283,7 +1283,13 @@ def tokenize_ja(text, char_times=None, vocab_readings=None):
             tok_start = line_offset
             next_char = line[line_offset + tok_len] if line_offset + tok_len < len(line) else ""
             line_offset += tok_len
-            if orig == "何" and line.startswith("何にも", tok_start):
+            # 何か/何も/何を读なに（词条"何（なん）"的vocab_readings会把全页的何带成なん）；
+            # "何か月/何か所"等数量说法仍读なん
+            if (orig.startswith("何") and all("ぁ" <= c <= "ん" for c in orig[1:])
+                    and line.startswith(("何か", "何も", "何を"), tok_start)
+                    and not line.startswith(("何か月", "何か所", "何か国", "何か年"), tok_start)):
+                hira = "なに" + orig[1:]
+            elif orig == "何" and line.startswith("何にも", tok_start):
                 hira = "なん"  # 何にも（なんにも）：pykakasi读なに
             elif vocab_readings and orig in vocab_readings and (prev_orig, orig) not in _TOKEN_READING_OVERRIDES_BY_PREV:
                 hira = vocab_readings[orig]

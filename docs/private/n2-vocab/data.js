@@ -10185,7 +10185,7 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "何",
-                  "kana": "なん",
+                  "kana": "なに",
                   "t": 0
                 },
                 {
@@ -65776,7 +65776,7 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "何",
-                  "kana": "なん",
+                  "kana": "なに",
                   "t": 0
                 },
                 {
@@ -66913,7 +66913,7 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "何",
-                  "kana": "なん",
+                  "kana": "なに",
                   "t": 0
                 },
                 {
@@ -102837,7 +102837,7 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "何",
-                  "kana": "なん",
+                  "kana": "なに",
                   "t": 1.56
                 },
                 {
@@ -155086,7 +155086,7 @@ window.LESSON_DATA = {
               "tokens": [
                 {
                   "text": "何",
-                  "kana": "なん",
+                  "kana": "なに",
                   "t": 0
                 },
                 {
@@ -297013,7 +297013,7 @@ window.LESSON_DATA = {
         },
         {
           "text": "何",
-          "kana": "なん"
+          "kana": "なに"
         },
         {
           "text": "を"
@@ -298606,7 +298606,7 @@ window.LESSON_DATA = {
         },
         {
           "text": "何",
-          "kana": "なん"
+          "kana": "なに"
         },
         {
           "text": "も"
@@ -306044,7 +306044,7 @@ window.LESSON_DATA = {
         },
         {
           "text": "何",
-          "kana": "なん"
+          "kana": "なに"
         },
         {
           "text": "か"
@@ -309554,7 +309554,7 @@ window.LESSON_DATA = {
         },
         {
           "text": "何",
-          "kana": "なん"
+          "kana": "なに"
         },
         {
           "text": "を"
@@ -329304,7 +329304,7 @@ window.LESSON_DATA = {
         },
         {
           "text": "何",
-          "kana": "なん"
+          "kana": "なに"
         },
         {
           "text": "も"
@@ -329706,7 +329706,7 @@ window.LESSON_DATA = {
       "stemTokens": [
         {
           "text": "何",
-          "kana": "なん"
+          "kana": "なに"
         },
         {
           "text": "か"
@@ -329904,7 +329904,7 @@ window.LESSON_DATA = {
         },
         {
           "text": "何",
-          "kana": "なん"
+          "kana": "なに"
         },
         {
           "text": "を"
@@ -330115,7 +330115,7 @@ window.LESSON_DATA = {
         },
         {
           "text": "何",
-          "kana": "なん"
+          "kana": "なに"
         },
         {
           "text": "を"
@@ -330249,7 +330249,7 @@ window.LESSON_DATA = {
           "tokens": [
             {
               "text": "何",
-              "kana": "なん"
+              "kana": "なに"
             },
             {
               "text": "か"
@@ -330393,7 +330393,7 @@ window.LESSON_DATA = {
         },
         {
           "text": "何",
-          "kana": "なん"
+          "kana": "なに"
         },
         {
           "text": "を"
@@ -331506,7 +331506,7 @@ window.LESSON_DATA = {
         },
         {
           "text": "何",
-          "kana": "なん"
+          "kana": "なに"
         },
         {
           "text": "か"
@@ -337956,7 +337956,7 @@ window.LESSON_DATA = {
         },
         {
           "text": "何",
-          "kana": "なん"
+          "kana": "なに"
         },
         {
           "text": "を"
