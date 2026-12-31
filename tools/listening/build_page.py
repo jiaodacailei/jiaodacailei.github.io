@@ -684,7 +684,7 @@ def _resolve_hira(orig, hira, prev_orig, next_char=None, prev2_orig=None):
     # 2061「止まる/留まる（とどまる）」的两条例句里"止まる"读とどまる（pykakasi读とま）；
     # 限定前两个token，不误伤"木に止まる""電車が止まる"之类读とまる的句子。
     # 第15单元："軒の下で雨宿り"的下读した、"文章の体はまだ為していない"的体读たい（Sudachi/pykakasi默认读もと/からだ）
-    if orig == "下" and prev_orig == "の" and prev2_orig == "軒":
+    if orig == "下" and prev_orig == "の" and prev2_orig in ("軒", "屋根"):
         return "した"
     if orig == "体" and prev_orig == "の" and prev2_orig == "文章":
         return "たい"

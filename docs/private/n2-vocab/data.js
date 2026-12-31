@@ -136512,12 +136512,12 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "下",
-                  "kana": "もと",
+                  "kana": "した",
                   "t": 1.92
                 },
                 {
                   "text": "で",
-                  "t": 2.06
+                  "t": 2.04
                 },
                 {
                   "text": "暮",
@@ -136526,11 +136526,11 @@ window.LESSON_DATA = {
                 },
                 {
                   "text": "ら",
-                  "t": 2.42
+                  "t": 2.44
                 },
                 {
                   "text": "す",
-                  "t": 2.52
+                  "t": 2.54
                 },
                 {
                   "text": "。"
@@ -136541,7 +136541,7 @@ window.LESSON_DATA = {
               "blanks": [
                 "三世代が一つ屋根の下で暮らす"
               ],
-              "audio": "audio/seg-353cb389d45b.mp3"
+              "audio": "audio/seg-195a200a7ced.mp3"
             },
             {
               "id": 2548,
